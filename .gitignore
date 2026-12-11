@@ -1,0 +1,9 @@
+# Exclude presentations
+Pitch_Deck.pptx
+PricePoint-presentation.pdf
+*.pptx
+*.pdf
+
+# OS & Jupyter
+.DS_Store
+.ipynb_checkpoints/
