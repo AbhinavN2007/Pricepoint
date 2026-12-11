@@ -1,0 +1,50 @@
+SKU_ID,Product_Name,Category,Base_Cost_INR,Margin_Target_Pct,Shelf_Life_Days
+SKU0001,Smart Earbuds,Electronics,8000,0.18,
+SKU0002,4K Smart TV 43-inch,Electronics,18000,0.18,
+SKU0003,Gaming Console X1,Electronics,30000,0.18,
+SKU0004,Smartwatch Series 5,Electronics,9000,0.18,
+SKU0005,Bluetooth Speaker Pro,Electronics,6000,0.18,
+SKU0006,Laptop Air 14,Electronics,42000,0.18,
+SKU0007,Wireless Headphones Max,Electronics,12000,0.18,
+SKU0008,Premium Basmati Rice 5kg,Groceries,550,0.18,77.0
+SKU0009,Organic Olive Oil 1L,Groceries,850,0.18,329.0
+SKU0010,Arabica Coffee 500g,Groceries,420,0.18,48.0
+SKU0011,Almonds 500g,Groceries,520,0.18,243.0
+SKU0012,Protein Oats 1kg,Groceries,360,0.18,134.0
+SKU0013,Green Tea 100g,Groceries,280,0.18,139.0
+SKU0014,Cotton T-Shirt,Apparel,500,0.18,
+SKU0015,Denim Jeans,Apparel,1600,0.18,
+SKU0016,Running Jacket,Apparel,2200,0.18,
+SKU0017,Casual Sneakers,Apparel,2800,0.18,
+SKU0018,Hoodie Classic,Apparel,1900,0.18,
+SKU0019,Formal Shirt,Apparel,1500,0.18,
+SKU0020,Air Fryer 4L,Home & Kitchen,5000,0.18,
+SKU0021,Mixer Grinder,Home & Kitchen,3800,0.18,
+SKU0022,Nonstick Cookware Set,Home & Kitchen,3200,0.18,
+SKU0023,Vacuum Cleaner,Home & Kitchen,6500,0.18,
+SKU0024,Electric Kettle,Home & Kitchen,1800,0.18,
+SKU0025,Bedsheet King,Home & Kitchen,1400,0.18,
+SKU0026,Face Serum 30ml,Beauty & Personal Care,900,0.18,270.0
+SKU0027,Shampoo 650ml,Beauty & Personal Care,500,0.18,249.0
+SKU0028,Sunscreen SPF50,Beauty & Personal Care,650,0.18,160.0
+SKU0029,Hair Dryer,Beauty & Personal Care,1800,0.18,210.0
+SKU0030,Beard Trimmer,Beauty & Personal Care,2200,0.18,221.0
+SKU0031,Body Lotion 400ml,Beauty & Personal Care,450,0.18,194.0
+SKU0032,Running Shoes,Sports & Fitness,3000,0.18,
+SKU0033,Yoga Mat,Sports & Fitness,900,0.18,
+SKU0034,Dumbbell Set 10kg,Sports & Fitness,1800,0.18,
+SKU0035,Resistance Bands,Sports & Fitness,700,0.18,
+SKU0036,Fitness Tracker,Sports & Fitness,2600,0.18,
+SKU0037,Sports Bottle,Sports & Fitness,550,0.18,
+SKU0038,Exam Prep Book,Books & Stationery,450,0.18,
+SKU0039,Notebook Pack,Books & Stationery,300,0.18,
+SKU0040,Planner 2025,Books & Stationery,500,0.18,
+SKU0041,Pen Set,Books & Stationery,250,0.18,
+SKU0042,Art Supplies Kit,Books & Stationery,800,0.18,
+SKU0043,Desk Organizer,Books & Stationery,650,0.18,
+SKU0044,Dog Food 5kg,Pet Supplies,1600,0.18,73.0
+SKU0045,Cat Food 3kg,Pet Supplies,1100,0.18,315.0
+SKU0046,Pet Shampoo,Pet Supplies,450,0.18,345.0
+SKU0047,Chew Toy Pack,Pet Supplies,350,0.18,340.0
+SKU0048,Cat Litter 10kg,Pet Supplies,900,0.18,169.0
+SKU0049,Pet Bed,Pet Supplies,1800,0.18,238.0
